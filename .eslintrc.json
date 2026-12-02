@@ -45,6 +45,12 @@
     "node_modules/",
     "*.generated.ts",
     "coverage",
+    "src/delete-old-function.ts",
+    "src/find-snapshot-function.ts",
+    "src/parameters-function.ts",
+    "src/test-wait-function.ts",
+    "src/test-function.ts",
+    "src/wait-function.ts",
     "!.projenrc.js"
   ],
   "rules": {

@@ -4,6 +4,8 @@
 
 ### RdsSanitizedSnapshotter <a name="RdsSanitizedSnapshotter" id="@cloudsnorkel/cdk-rds-sanitized-snapshots.RdsSanitizedSnapshotter"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 A process to create sanitized snapshots of RDS instance or cluster, optionally on a schedule.
 
 The process is handled by a step function.
