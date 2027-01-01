@@ -19,6 +19,11 @@ const project = new awscdk.AwsCdkConstructLibrary({
     '@types/aws-lambda',
   ],
   packageManager: 'pnpm',
+  pnpmOptions: {
+    workspaceYamlOptions: {
+      minimumReleaseAge: 7200, // same five days as depsUpgradeOptions.cooldown, but for transitive deps too
+    },
+  },
   deps: [
   ],
   releaseToNpm: true,
